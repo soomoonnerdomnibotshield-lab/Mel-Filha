@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quiz + Aniversário Mel</title>
+
+<style>
+/* ------------ GERAL ------------ */
+body{
+  margin:0;
+  font-family:"Poppins", sans-serif;
+  color:white;
+  background:#000;
+}
+
+/* ------------ QUIZ ------------ */
+#quiz-section{
+  padding:20px;
+  text-align:center;
+}
+
+.member-photo{
+  width:300px;
+  height:300px;
+  object-fit:cover;
+  border-radius:12px;
+  display:block;
+  margin:0 auto 20px;
+}
+
+.options button{
+  padding:12px 20px;
+  font-size:18px;
+  border:none;
+  margin:8px;
+  border-radius:10px;
+  background:#222;
+  color:white;
+  cursor:pointer;
+}
+.options button.correct{background:#7CFF7C;color:#013D01;}
+.options button.wrong{background:#FF7A7A;color:#300;}
+
+.progress{
+  width:90%;
+  height:12px;
+  background:#333;
+  margin:20px auto;
+  border-radius:10px;
+}
+.progress i{
+  display:block;
+  height:100%;
+  width:0%;
+  background:linear-gradient(90deg, #ff6baf, #6ad3ff);
+  border-radius:10px;
+  transition:.4s;
+}
+
+/* ------------ ANIVERSÁRIO ------------ */
+#birthday-section{
+  display:none;
+  padding:20px;
+  text-align:center;
+}
+
+/* Banner no formato exato do YouTube (2560 x 423) */
+.yt-banner {
+  width: 100%;
+  max-width: 2560px;
+  aspect-ratio: 2560 / 423; /* mantém o formato YouTube */
+  margin: 0 auto 25px;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 0 25px rgba(255, 107, 175, 0.35);
+}
+
+.yt-banner-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* BANNER CENTRAL NO TOPO */
+.top-banner{
+  width:90%;
+  max-width:900px;
+  height:180px;
+  margin:0 auto 25px;
+  border-radius:14px;
+  background:#111;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+/* TÍTULO DEGRADÊ */
+.aniver-title{
+  font-size:36px;
+  font-weight:800;
+  background:linear-gradient(90deg, #6ad3ff, #ff6baf);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+  margin-bottom:20px;
+}
+
+/* TEXTO DEGRADÊ */
+.aniver-text{
+  max-width:850px;
+  margin:20px auto;
+  font-size:19px;
+  line-height:1.6;
+  font-weight:500;
+  background:linear-gradient(90deg, #6ad3ff, #ff6baf);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+/* BANNERS DO ANIVERSÁRIO */
+.banner-area{
+  width:100%;
+  max-width:900px;
+  margin:25px auto;
+  display:flex;
+  flex-wrap:wrap;
+  gap:14px;
+  justify-content:center;
+}
+.banner-area img{
+  width:48%;
+  max-width:420px;
+  border-radius:12px;
+}
+
+/* VÍDEO TAMANHO BANNER YOUTUBE */
+.video-box{
+  width:90%;
+  max-width:1280px; /* igual vídeo do youtube */
+  margin:40px auto;
+}
+.video-box video{
+  width:100%;
+  border-radius:12px;
+}
+
+</style>
+</head>
+<body>
+
+<!-- ------------------ QUIZ ------------------ -->
+<div id="quiz-section">
+
+  <h1>Hihihi💛</h1>
+  <p>Complete o nome do membro.</p>
+
+  <img id="memberPhoto" class="member-photo" src="">
+  <h2 id="nameHalf"></h2>
+
+  <div class="options" id="optionsArea"></div>
+
+  <div class="progress"><i id="progBar"></i></div>
+</div>
+
+
+
+<!-- ------------------ ANIVERSÁRIO ------------------ -->
+<div id="birthday-section">
+
+<div class="yt-banner">
+  <img src="https://files.catbox.moe/qcckn9.jpg" class="yt-banner-img" alt="Banner YouTube">
+</div>
+
+<h1 class="aniver-title">🎉💛 Feliz Aniversário, Mel 💛🎉</h1>
+
+
+  <!-- BANNER CENTRAL EM CIMA -->
+  <div class="top-banner">
+    <h2 style="font-size:26px;">Oi criança kk</h2>
+  </div>
+
+<!-- BANNER FORMATO YOUTUBE -->
+
+
+  <p class="aniver-text">
+    No 8º ano eu vivia pensando: ‘cara, que garota estranha’. Eu te julgava sem dó kkkkk. Aí a gente ficou amigo… e descobri que o estranho da história era literalmente eu
+    <br><br>
+Mas né… essa nem era a intenção do site kkkkk. Eu entrei só pra te mandar um parabéns atrasado mesmo, porque minha criancinha tá ficando velhinha, olha aí, crescendo, amadurecendo… e eu aqui fingindo que não tô emocionado kkkk
+
+Eu não vou te desejar "muitos anos de vida" porque, sinceramente, isso depende mais de você do que de mim kkkk, mas o que eu realmente quero, e isso eu posso falar sem medo,  e que você consiga tudo aquilo que você sonha, tudo aquilo que você guarda quietinha aí dentro da cabeça de maçã kk. Mel, você merece demais cada coisinha boa ta bomm?
+
+E claro, isso também depende de você… mas como eu sou  um escritor profissional de qualidade (mentira, kkkkk), vou colocar aqui como se fosse uma profecia: você ainda vai olhar pra trás e rir de cada momento que achou que não ia dar certo, porque vai dar bom,  E vai dar por sua causa, porque você é bem curiosa, inteligente so é teimosa, mas é seu jeito né kk
+
+Então, mesmo atrasado, tá aqui: feliz aniversário, Mel. Que teu novo ciclo seja gigante, leve, cheio de coisa boa, e com gente que te valoriza, cheio de risadas do nada e conversas bobas às duas da manhã (mentira, 22:00 você tem que ta mimindo), e que você continue sendo minha amiguinha (eu acho), se não me matar, amém.
+
+E que ano que vem eu lembre do dia certo kkkkkkk (vou lembrar por que sou muito bom)
+    <br><br>
+  É, bom, é so isso mesmo
+  </p>
+
+  <div class="banner-area">
+    <img src="https://files.catbox.moe/jrdb5i.jpg">
+    <img src="https://files.catbox.moe/czk6ad.jpg">
+    <img src="https://files.catbox.moe/z6xziz.jpg">
+    <img src="https://files.catbox.moe/nbm3fv.jpg">
+  </div>
+
+  <p class="aniver-text">
+    Bom, espero que tenha gostado💛✨
+  </p>
+
+  <!-- VÍDEO TAMANHO YOUTUBE -->
+  <div class="video-box">
+    <video id="finalVideo" src="https://files.catbox.moe/0l847l.mp4" controls></video>
+  </div>
+
+</div>
+
+
+
+<script>
+/* ----------------- LÓGICA DO QUIZ ----------------- */
+
+const members = [
+  { photo:"https://files.catbox.moe/qw5te5.jpg", half:"BANG", correct:"CHAN", wrong:["JIN","MIN","G"] },
+  { photo:"https://files.catbox.moe/bn3ln0.jpg", half:"LEE", correct:"KNOW", wrong:["KO","KNO","NOW"] },
+  { photo:"https://files.catbox.moe/1ll4dq.jpg", half:"CHANG", correct:"BIN", wrong:["BIX","BING","BI"] },
+  { photo:"https://files.catbox.moe/ymc8sp.jpg", half:"HYUN", correct:"JIN", wrong:["JINN","JUN","HAN"] }
+];
+
+let index = 0;
+
+const photo = document.getElementById("memberPhoto");
+const half = document.getElementById("nameHalf");
+const optionsDiv = document.getElementById("optionsArea");
+const bar = document.getElementById("progBar");
+
+function loadMember(){
+  const m = members[index];
+  photo.src = m.photo;
+  half.textContent = m.half;
+
+  let opts = [m.correct, ...m.wrong].sort(()=>Math.random()-0.5);
+
+  optionsDiv.innerHTML = "";
+  opts.forEach(opt=>{
+    const btn = document.createElement("button");
+    btn.textContent = opt;
+    btn.onclick = ()=>checkAnswer(btn, opt);
+    optionsDiv.appendChild(btn);
+  });
+
+  bar.style.width = `${(index/members.length)*100}%`;
+}
+
+function checkAnswer(btn, ans){
+  const m = members[index];
+
+  if(ans === m.correct){
+    btn.classList.add("correct");
+
+    setTimeout(()=>{
+      index++;
+      if(index >= members.length){
+        finishQuiz();
+      }else{
+        loadMember();
+      }
+    },600);
+
+  } else {
+    btn.classList.add("wrong");
+    setTimeout(()=>btn.classList.remove("wrong"),500);
+  }
+}
+
+function finishQuiz(){
+  document.getElementById("quiz-section").style.display = "none";
+  document.getElementById("birthday-section").style.display = "block";
+
+  // NÃO toca sozinho, só aparece
+}
+
+loadMember();
+</script>
+
+</body>
+</html>
